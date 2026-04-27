@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;AAMA","sources":["src/style.css"],"sourcesContent":[".box{\n    width: 100px;\n    height: 100px;\n    border: 1px solid black;\n}\n\n.play{\n    width: 100px;\n    height: 100px;\n    background-color: red;\n}"],"names":[],"version":3,"file":"homework-asynchrony.2cdaf7bc.css.map","sourceRoot":"/__parcel_source_root/"}
